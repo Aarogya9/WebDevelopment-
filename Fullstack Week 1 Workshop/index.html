@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div>
+      <h1>EduHub</h1>
+      <p>Simple Online Learning</p>
+    </div>
+    <p>Academic Year 2026</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#path">Study Path</a></li>
+      <li><a href="#media">Lectures</a></li>
+      <li><a href="#sidebar">Resources</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main + Sidebar Grid -->
+  <div class="container">
+
+    <main>
+      <!-- Section 1: Courses -->
+      <section id="courses">
+        <h2>Courses</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>HTML Basics</h3>
+            <p>Learn webpage structure and semantic tags.</p>
+            <a href="#media">Start Learning</a>
+          </article>
+
+          <article class="card">
+            <h3>CSS Layouts</h3>
+            <p>Style pages using Flexbox and CSS Grid.</p>
+            <a href="#path">View Guide</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 2: Only One Image Inside Figure & Figcaption -->
+      <section id="path">
+        <h2>Learning Steps</h2>
+        <figure>
+          <img src="sample.jpg" alt="Student studying web development at a desk">
+          <figcaption>Figure 1: Structured daily study approach for web development.</figcaption>
+        </figure>
+      </section>
+
+      <!-- Section 3: Video & Audio -->
+      <section id="media">
+        <h2>Video &amp; Audio</h2>
+        <div class="media-grid">
+          <div class="box full">
+            <h3>Intro Video</h3>
+            <video controls>
+              <source src="lesson.mp4" type="video/mp4">
+              Your browser does not support video.
+            </video>
+          </div>
+
+          <div class="box">
+            <h3>Study Tips Audio</h3>
+            <audio controls>
+              <source src="tips.mp3" type="audio/mpeg">
+              Your browser does not support audio.
+            </audio>
+          </div>
+
+          <div class="box">
+            <h3>Quick Notes</h3>
+            <ul>
+              <li>Use semantic HTML tags</li>
+              <li>Keep CSS clean and simple</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Sidebar -->
+    <aside id="sidebar">
+      <h2>Notices</h2>
+      <ul>
+        <li>Monday: HTML Quiz</li>
+        <li>Wednesday: CSS Lab</li>
+      </ul>
+
+      <h2>Links</h2>
+      <ul>
+        <li><a href="#courses">Course List</a></li>
+        <li><a href="#media">Lecture Notes</a></li>
+      </ul>
+    </aside>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div>
+      <h3>EduHub</h3>
+      <p>Learn web development step by step.</p>
+    </div>
+    <div>
+      <h3>Navigation</h3>
+      <a href="#courses">Courses</a> |
+      <a href="#path">Study Path</a>
+    </div>
+    <p class="copy">&copy; 2026 EduHub</p>
+  </footer>
+
+</body>
+</html>
